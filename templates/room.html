@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>List Your Room | NestLink</title>
+    <link rel="stylesheet" href="static/css/style.css">
+</head> 
+<body>
+
+<div class="auth-container">
+
+    <div class="auth-box">
+
+        <h1>List Your Room</h1>
+        <p>Tell students about your available room.</p>
+
+        <form>
+
+            <label>Room Location</label>
+            <select required>
+                <option value="">Select Location</option>
+                <option>Savar</option>
+                <option>Dhanmondi</option>
+                <option>Mirpur</option>
+                <option>Uttara</option>
+                <option>Mohakhali</option>
+                <option>Bashundhara R/A</option>
+                <option>Mohammadpur</option>
+                <option>Other</option>
+            </select>
+
+            <label>Room Type</label>
+            <select required>
+                <option value="">Select Room Type</option>
+                <option>Single Room</option>
+                <option>Shared Room</option>
+                <option>Sublet</option>
+            </select>
+
+            <label>Total Room Capacity</label>
+            <input type="number" min="1" placeholder="How many people can stay?" required>
+
+            <label>Current Occupants</label>
+            <input type="number" min="0" placeholder="How many people live there now?" required>
+
+            <label>Available Spots</label>
+            <input type="number" min="1" placeholder="How many roommates do you need?" required>
+
+            <label>Monthly Rent Per Person (BDT)</label>
+            <input type="number" min="1" placeholder="Enter monthly rent" required>
+
+            <label>Room Facilities</label>
+
+            <label><input type="checkbox" name="facilities" value="WiFi"> Wi-Fi</label>
+            <label><input type="checkbox" name="facilities" value="Attached Bathroom"> Attached Bathroom</label>
+            <label><input type="checkbox" name="facilities" value="Meals"> Meals</label>
+            <label><input type="checkbox" name="facilities" value="Generator"> Generator</label>
+            <label><input type="checkbox" name="facilities" value="Kitchen"> Kitchen</label>
+
+            <label>Additional Information</label>
+            <input type="text" placeholder="Describe your room">
+
+            <button type="submit" class="auth-btn">Post Your Room</button>
+
+        </form>
+
+        <a href="dashboard.html" class="back-home">← Back to Dashboard</a>
+
+    </div>
+
+</div>
+
+</body>
+</html>

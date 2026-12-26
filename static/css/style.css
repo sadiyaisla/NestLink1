@@ -1,0 +1,265 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8faf9;
+    color: #172b25;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: white;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #173f35;
+}
+
+.logo span {
+    color: #36a477;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 35px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #444;
+    font-size: 15px;
+}
+
+.nav-links a:hover {
+    color: #36a477;
+}
+
+.nav-buttons a {
+    text-decoration: none;
+    margin-left: 15px;
+    padding: 12px 22px;
+    border-radius: 7px;
+}
+
+.login {
+    color: #173f35;
+}
+
+.signup,
+.primary-btn {
+    background: #236b53;
+    color: white;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 90px 8%;
+    gap: 60px;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.tagline {
+    color: #36a477;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: 53px;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: #36a477;
+}
+
+.description {
+    color: #68746f;
+    line-height: 1.8;
+    max-width: 520px;
+    margin-bottom: 30px;
+}
+
+.hero-buttons a {
+    display: inline-block;
+    text-decoration: none;
+    padding: 15px 23px;
+    border-radius: 7px;
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+.secondary-btn {
+    border: 1px solid #236b53;
+    color: #236b53;
+}
+
+.features {
+    display: flex;
+    gap: 35px;
+    margin-top: 65px;
+}
+
+.features h3 {
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.features p {
+    font-size: 12px;
+    color: #84908a;
+}
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.image-placeholder {
+    width: 430px;
+    height: 420px;
+    background: #dcefe5;
+    border-radius: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.home-icon {
+    font-size: 100px;
+    margin-bottom: 25px;
+}
+
+.image-placeholder h2 {
+    font-size: 29px;
+    color: #236b53;
+    line-height: 1.4;
+}
+
+.image-placeholder p {
+    color: #647c70;
+    margin-top: 12px;
+}
+
+@media (max-width: 850px) {
+    .nav-links {
+        display: none;
+    }
+
+    .hero {
+        flex-direction: column;
+        padding: 50px 6%;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .features {
+        flex-wrap: wrap;
+    }
+
+    .image-placeholder {
+        width: 100%;
+    }
+}
+/* Login and Registration */
+
+.auth-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #eaf4ee;
+    padding: 20px;
+}
+
+.auth-box {
+    background: white;
+    width: 420px;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+}
+
+.auth-box h1 {
+    color: #236b53;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.auth-box > p {
+    color: #777;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.auth-box label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.auth-box input {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    outline: none;
+}
+
+.auth-box input:focus {
+    border-color: #36a477;
+}
+
+.auth-btn {
+    width: 100%;
+    padding: 14px;
+    background: #236b53;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.auth-footer {
+    margin-top: 25px;
+    font-size: 14px;
+}
+
+.auth-footer a,
+.back-home {
+    color: #236b53;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.back-home {
+    display: block;
+    text-align: center;
+    margin-top: 25px;
+}

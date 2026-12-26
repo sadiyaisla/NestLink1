@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Roommates | NestLink</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f8f6;
+            color: #193b32;
+        }
+
+        .navbar {
+            background: white;
+            padding: 20px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+        }
+
+        .logo {
+            font-size: 27px;
+            font-weight: bold;
+            color: #236b53;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #344b43;
+            font-weight: 500;
+        }
+
+        .nav-links a:hover {
+            color: #26936d;
+        }
+
+        .page-container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 45px auto;
+        }
+
+        .page-heading {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .page-heading h1 {
+            font-size: 35px;
+            color: #236b53;
+            margin-bottom: 12px;
+        }
+
+        .page-heading p {
+            color: #718078;
+        }
+
+        .search-box {
+            background: white;
+            padding: 30px;
+            border-radius: 14px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            margin-bottom: 40px;
+        }
+
+        .search-box h2 {
+            margin-bottom: 25px;
+        }
+
+        .search-form {
+            display: grid;
+            grid-template-columns: 1fr 1fr auto;
+            gap: 20px;
+            align-items: end;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .form-group select,
+        .form-group input {
+            width: 100%;
+            padding: 13px;
+            border: 1px solid #ddd;
+            border-radius: 7px;
+            font-size: 15px;
+        }
+
+        .search-btn {
+            padding: 14px 25px;
+            background: #236b53;
+            color: white;
+            border: none;
+            border-radius: 7px;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+        .search-btn:hover {
+            background: #18543f;
+        }
+
+        .matches-heading {
+            margin-bottom: 22px;
+        }
+
+        .matches-heading h2 {
+            margin-bottom: 8px;
+        }
+
+        .matches-heading p {
+            color: #718078;
+        }
+
+        .match-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        .match-card {
+            background: white;
+            padding: 28px;
+            border-radius: 13px;
+            border: 1px solid #e5eee9;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        .match-card h3 {
+            color: #236b53;
+            font-size: 21px;
+            margin-bottom: 18px;
+        }
+
+        .match-card p {
+            margin-bottom: 12px;
+            color: #596b63;
+        }
+
+        .match-score {
+            margin: 20px 0;
+            padding: 13px;
+            background: #eaf4ee;
+            border-radius: 7px;
+            color: #236b53;
+            font-weight: bold;
+        }
+
+        .request-btn {
+            width: 100%;
+            padding: 13px;
+            border: none;
+            background: #236b53;
+            color: white;
+            border-radius: 7px;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+        .request-btn:hover {
+            background: #18543f;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: white;
+            color: #718078;
+            margin-top: 60px;
+        }
+
+        @media (max-width: 700px) {
+            .search-form,
+            .match-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .navbar {
+                flex-direction: column;
+                gap: 18px;
+            }
+
+            .nav-links {
+                gap: 15px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .page-heading h1 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <div class="logo">NestLink</div>
+
+        <div class="nav-links">
+            <a href="dashboard.html">Dashboard</a>
+            <a href="profile.html">My Profile</a>
+        </div>
+
+    </nav>
+
+    <main class="page-container">
+
+        <div class="page-heading">
+            <h1>Find Your Roommate</h1>
+            <p>Discover students who match your lifestyle and budget.</p>
+        </div>
+
+        <section class="search-box">
+
+            <h2>Search Roommates</h2>
+
+            <form class="search-form">
+
+                <div class="form-group">
+                    <label>Preferred Location</label>
+                    <select>
+                        <option>All Locations</option>
+                        <option>Savar</option>
+                        <option>Dhanmondi</option>
+                        <option>Mirpur</option>
+                        <option>Uttara</option>
+                        <option>Mohakhali</option>
+                        <option>Bashundhara R/A</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Maximum Monthly Budget (BDT)</label>
+                    <input type="number" placeholder="Enter your budget">
+                </div>
+
+                <button type="submit" class="search-btn">
+                    Search Roommates
+                </button>
+
+            </form>
+
+        </section>
+
+        <section>
+
+            <div class="matches-heading">
+                <h2>Roommate Matches</h2>
+                <p>Students who may match your preferences.</p>
+            </div>
+
+            <div class="match-grid">
+
+                <div class="match-card">
+                    <h3>Student Match 01</h3>
+
+                    <p><strong>Location:</strong> Savar</p>
+                    <p><strong>Budget:</strong> ৳3,000 - ৳4,000</p>
+                    <p><strong>Sleep Schedule:</strong> Early Sleeper</p>
+                    <p><strong>Cleanliness:</strong> Very Clean</p>
+
+                    <div class="match-score">
+                        Compatibility: --%
+                    </div>
+
+                    <button class="request-btn" type="button">
+                        Send Request
+                    </button>
+                </div>
+
+                <div class="match-card">
+                    <h3>Student Match 02</h3>
+
+                    <p><strong>Location:</strong> Mirpur</p>
+                    <p><strong>Budget:</strong> ৳4,000 - ৳5,000</p>
+                    <p><strong>Sleep Schedule:</strong> Night Owl</p>
+                    <p><strong>Cleanliness:</strong> Moderate</p>
+
+                    <div class="match-score">
+                        Compatibility: --%
+                    </div>
+
+                    <button class="request-btn" type="button">
+                        Send Request
+                    </button>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 NestLink. Find Your Perfect Roommate.</p>
+    </footer>
+
+</body>
+</html>
